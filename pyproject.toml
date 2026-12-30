@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-volatility-target-cta-engine"
+version = "0.1.0"
+description = "Zero-dependency Volatility-Targeted Time-Series Momentum (TSMOM / CTA) engine with crisis-alpha drawdown audit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+quant-volatility-target-cta-engine = "vol_target_cta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
